@@ -9,7 +9,7 @@ No notebook, defina a URL publicada e o hash completo:
 
 ```python
 REPOSITORY = "https://github.com/antonioagbbernardo/arthur-interfaces-reorg.git"
-COMMIT = "SUBSTITUA_PELO_HASH_DO_COMMIT_PUBLICADO"
+COMMIT = "b8f83bb2ac3e0d9d7885af6ef963bb24e472dcb9"
 ```
 
 Use o notebook [`examples/colab_quickstart.ipynb`](../examples/colab_quickstart.ipynb),

@@ -10,7 +10,7 @@ Em uma célula do Colab:
 
 ```python
 REPOSITORY = "https://github.com/antonioagbbernardo/arthur-interfaces-reorg.git"
-COMMIT = "SUBSTITUA_PELO_HASH_DO_COMMIT_PUBLICADO"
+COMMIT = "b8f83bb2ac3e0d9d7885af6ef963bb24e472dcb9"
 PROJECT_DIR = "/content/graph-clustering-framework"
 
 import pathlib
