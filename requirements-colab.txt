@@ -1,0 +1,4 @@
+# Colab/benchmark environment. Install the local project itself with `pip install -e .`.
+-r requirements-core.txt
+pandas>=1.5
+matplotlib>=3.6

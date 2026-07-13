@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-clustering-framework"
+version = "0.2.0"
+description = "Graph construction and community-based clustering experiments"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE.txt"}
+authors = [
+  {name = "Artur Porto", email = "aartur.porto@gmail.com"},
+]
+dependencies = [
+  "numpy>=1.23",
+  "python-igraph>=0.10",
+  "scikit-learn>=1.2",
+  "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+legacy = ["networkx>=2.8"]
+visualization = [
+  "IPython>=8",
+  "cairocffi>=1.4",
+  "matplotlib>=3.6",
+  "plotly>=5.14",
+]
+analysis = [
+  "autorank>=1.1",
+  "pandas>=1.5",
+  "seaborn>=0.12",
+  "svgutils>=0.3",
+]
+dev = [
+  "build>=1",
+  "pytest>=7",
+]
+
+[project.urls]
+Repository = "https://github.com/antonioagbbernardo/arthur-interfaces-reorg"
+Upstream = "https://github.com/Interfaces-UFSCAR/graph-clustering-framework"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = [
+  "clustering*",
+  "graph_clustering_framework*",
+  "graph_visualization*",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

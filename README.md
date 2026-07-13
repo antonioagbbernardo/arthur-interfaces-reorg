@@ -1,5 +1,24 @@
 # Graph-Clustering-Framework
 
+> [!IMPORTANT]
+> Esta é a reorganização mantida em
+> `antonioagbbernardo/arthur-interfaces-reorg`, baseada no commit upstream
+> `a4a87058a6065f953fe0f3bfe5a37353378b4122`. Para novos experimentos, use a
+> API `graph_clustering_framework`; os imports antigos foram preservados apenas
+> para compatibilidade.
+
+Instalação local:
+
+```bash
+python -m pip install -e .
+```
+
+Exemplo reproduzível:
+
+- [Guia para Google Colab](docs/COLAB_REPRODUCIVEL.md)
+- [Notebook Colab](examples/colab_quickstart.ipynb)
+- [Avaliação técnica](docs/AVALIACAO.md)
+
 ## Proposal
 
 The main idea is to define a dataset:
